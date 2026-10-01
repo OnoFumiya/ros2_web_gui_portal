@@ -1,0 +1,2 @@
+# ros2_web_gui_portal
+ROS2のTopic上に配信されているURLをごとにボタンをまとめ、一つのページにしたGUIを公開するパッケージ。
