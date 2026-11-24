@@ -7,7 +7,7 @@
     A ROS 2 package that consolidates URLs published on ROS 2 topics into a single web portal page.
   </description>
   <maintainer email="fumiyaono.choi@gmail.com">OnoFumiya</maintainer>
-  <license>TODO: License declaration</license>
+  <license>BSD-3-Clause</license>
 
   <test_depend>ament_copyright</test_depend>
   <test_depend>ament_flake8</test_depend>
