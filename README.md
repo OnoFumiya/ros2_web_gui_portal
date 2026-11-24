@@ -61,8 +61,9 @@ First, prepare the following environment before proceeding to the installation s
 
 | System  | Version |
 | ------------- | ------------- |
-| ROS 2 | Rolling / Jazzy / Lyrical (ament_python) |
-| Python | 3.x (`fastapi`, `uvicorn`, `pyyaml`, `qrcode[pil]`) |
+| Ubuntu | 26.04 (Resolute Raccoon) |
+| ROS    | Lyrical Luth |
+| Python | 3.14 |
 | Browser / Tools | Chrome / Firefox / Chromium, `xdg-utils`, `rqt_image_view` |
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>

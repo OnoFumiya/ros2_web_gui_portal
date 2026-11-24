@@ -61,8 +61,9 @@ ROS 2 のトピック上で配信されている URL を単一の Web ポータ�
 
 | System  | Version |
 | ------------- | ------------- |
-| ROS 2 | Rolling / Jazzy / Lyrical (ament_python) |
-| Python | 3.x (`fastapi`, `uvicorn`, `pyyaml`, `qrcode[pil]`) |
+| Ubuntu | 26.04 (Resolute Raccoon) |
+| ROS    | Lyrical Luth |
+| Python | 3.14 |
 | Browser / Tools | Chrome / Firefox / Chromium, `xdg-utils`, `rqt_image_view` |
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
@@ -101,7 +102,7 @@ ROS 2 のトピック上で配信されている URL を単一の Web ポータ�
 1. [gui_topics.yaml](config/gui_topics.yaml) で各 GUI 設定を更新します。 \
     ここでは現在のデフォルト設定のまま進めます。 \
     また、[portal.launch.py](launch/portal.launch.py) には設定可能な引数がいくつか用意されています。 \
-    詳細な設定手順については [こちらのガイド](#how-to-setup) を参照してください。
+    詳細な設定手順については [こちらのガイド](#パラメータ設定) を参照してください。
 
 2. 必要な URL 配信元の起動 \
     URL トピックからまだ URL が配信されていない GUI のボタンは、ポータル画面上で無効化（`(Not Ready)`）された状態で表示されます。 \
